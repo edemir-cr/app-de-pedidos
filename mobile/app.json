@@ -1,9 +1,0 @@
-{
-  "expo": {
-    "name": "Pedidos",
-    "slug": "app-de-pedidos",
-    "version": "1.0.0",
-    "orientation": "portrait",
-    "userInterfaceStyle": "light"
-  }
-}
