@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📱 App de Pedidos
+# 📱 App de pedidos
 
 ![React Native](https://img.shields.io/badge/React%20Native-20232a?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 
@@ -33,6 +33,6 @@ React Native, TypeScript, Expo e AsyncStorage.
 
 <div align="center">
 
-**Edemir de Carvalho Rodrigues**
+**Desenvolvido por Edemir de Carvalho Rodrigues**
 
 </div>
